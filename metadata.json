@@ -1,0 +1,8 @@
+{
+  "name": "Copy of PrintModify - Premium DTF & Sublimation Printing",
+  "description": "A high-converting e-commerce landing page for PrintModify, specializing in custom DTF and Sublimation prints for businesses and individuals.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
